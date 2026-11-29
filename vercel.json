@@ -1,0 +1,1 @@
+{"cleanUrls":true,"rewrites":[{"source":"/proyectos/:id","destination":"/entry"}]}
